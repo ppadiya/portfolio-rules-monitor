@@ -1,0 +1,45 @@
+# IBKR portfolio rules monitor — read-only daily check.
+#
+# Install:
+#   sudo cp deploy/portfolio-monitor.* /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now portfolio-monitor.timer
+#
+# Run it by hand (does everything the timer does, including sending):
+#   sudo systemctl start portfolio-monitor.service
+#   journalctl -u portfolio-monitor -n 50
+#
+# THIS SERVICE CANNOT PLACE AN ORDER. The package it runs imports no
+# order-placement API and a test fails the build if one is ever added. Keep it
+# that way — do not extend this unit to run anything else.
+
+[Unit]
+Description=IBKR portfolio rules monitor (read-only daily check)
+Documentation=file:/opt/portfolio-monitor/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/opt/portfolio-monitor
+ExecStart=/opt/portfolio-monitor/run.sh
+
+# The monitor reads three HTTPS APIs and writes nothing to disk beyond its own
+# __pycache__. Everything below is the smallest sandbox that still allows that.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/opt/portfolio-monitor
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictRealtime=true
+LockPersonality=true
+
+# A run that hangs on a Flex poll must not hold the timer open until tomorrow.
+# The client's own poll budget is ~95s; this is the outer backstop.
+TimeoutStartSec=600

@@ -1,0 +1,31 @@
+# --- required by Week 1 gate ---
+.env
+*.log
+data/
+!.env.example
+
+# Secrets — real values live in the environment, never in the repo.
+.env
+.env.local
+*.env
+!.env.example
+
+# Saved Flex statements and snapshots. These contain full position and NAV
+# detail; useful for running the evaluator by hand, never to be committed.
+snapshots/
+*.flex.xml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

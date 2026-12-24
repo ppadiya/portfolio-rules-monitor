@@ -1,0 +1,48 @@
+[project]
+name = "portfolio-monitor"
+version = "0.1.0"
+description = "Read-only daily IBKR portfolio rules monitor"
+# 3.10, not 3.11: the Oracle VM that runs n8n has Python 3.10.12 and adding a
+# second runtime to a box running live workflows is a worse trade than the six
+# lines this costs. See models.StrValueEnum.
+requires-python = ">=3.10"
+
+# The evaluator and every pure module are stdlib only; `requests` is needed
+# solely by the three clients that talk to Flex, Supabase and Telegram.
+# Exact versions are pinned in requirements.txt — this range only records
+# which majors are supported.
+dependencies = ["requests>=2.32,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+include = ["portfolio_monitor*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+
+[tool.ruff]
+line-length = 100
+# Must match requires-python, or UP042 will push StrValueEnum back to
+# enum.StrEnum and break the VM.
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+    "E",    # pycodestyle
+    "F",    # pyflakes
+    "I",    # isort
+    "UP",   # pyupgrade
+    "B",    # bugbear
+    "SIM",  # simplify
+    "RUF",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# The order-API guard needs to name forbidden symbols in order to forbid them.
+"tests/test_no_order_apis.py" = ["E501"]
+# One holding per line, and gitleaks markers that must stay on their own line.
+"seed.py" = ["E501"]
+"tests/test_supabase_store.py" = ["E501"]

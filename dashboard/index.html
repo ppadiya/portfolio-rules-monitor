@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio Rules Monitor: demo</title>
+    <meta name="description" content="Read-only demo of a daily portfolio rules monitor, running on fictional data." />
+    <link rel="stylesheet" href="style.css" />
+    <script src="config.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <p class="notice">Demo. Every company, balance and position here is fictional.</p>
+    <main>
+      <header>
+        <h1>Portfolio Rules Monitor</h1>
+        <p id="asof" class="muted">Loading…</p>
+      </header>
+
+      <section id="totals" class="tiles" aria-label="Account totals"></section>
+
+      <section>
+        <h2>Open breaches</h2>
+        <div id="breaches"></div>
+      </section>
+
+      <section>
+        <h2>Rules</h2>
+        <div id="rules" class="tiles rules"></div>
+      </section>
+
+      <section>
+        <h2>Theme exposure against cap</h2>
+        <p class="muted">Share of net asset value. The dashed line marks each theme's cap.</p>
+        <div id="themes" class="meters"></div>
+      </section>
+
+      <section>
+        <h2>Net asset value, last 30 days</h2>
+        <div id="trend"></div>
+      </section>
+
+      <section>
+        <h2>Positions</h2>
+        <div id="positions" class="scroll"></div>
+      </section>
+    </main>
+  </body>
+</html>

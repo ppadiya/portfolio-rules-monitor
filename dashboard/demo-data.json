@@ -1,0 +1,559 @@
+{
+ "account_snapshot": [
+  {
+   "snapshot_date": "2026-11-25",
+   "nav": 585700.0,
+   "cash": 88000.0,
+   "gross_position_value": 497700.0,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-11-26",
+   "nav": 588474.79,
+   "cash": 88000.0,
+   "gross_position_value": 500474.79,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-11-27",
+   "nav": 589480.32,
+   "cash": 88000.0,
+   "gross_position_value": 501480.32,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-11-28",
+   "nav": 588280.27,
+   "cash": 88000.0,
+   "gross_position_value": 500280.27,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-11-29",
+   "nav": 586108.23,
+   "cash": 88000.0,
+   "gross_position_value": 498108.23,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-11-30",
+   "nav": 584936.04,
+   "cash": 88000.0,
+   "gross_position_value": 496936.04,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-01",
+   "nav": 585981.73,
+   "cash": 88000.0,
+   "gross_position_value": 497981.73,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-02",
+   "nav": 588785.52,
+   "cash": 88000.0,
+   "gross_position_value": 500785.52,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-03",
+   "nav": 591555.16,
+   "cash": 88000.0,
+   "gross_position_value": 503555.16,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-04",
+   "nav": 592521.13,
+   "cash": 88000.0,
+   "gross_position_value": 504521.13,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-05",
+   "nav": 591277.08,
+   "cash": 88000.0,
+   "gross_position_value": 503277.08,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-06",
+   "nav": 589089.9,
+   "cash": 88000.0,
+   "gross_position_value": 501089.9,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "nav": 587942.94,
+   "cash": 88000.0,
+   "gross_position_value": 499942.94,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-08",
+   "nav": 589035.24,
+   "cash": 88000.0,
+   "gross_position_value": 501035.24,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-09",
+   "nav": 591871.64,
+   "cash": 88000.0,
+   "gross_position_value": 503871.64,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-10",
+   "nav": 594635.21,
+   "cash": 88000.0,
+   "gross_position_value": 506635.21,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-11",
+   "nav": 595560.99,
+   "cash": 88000.0,
+   "gross_position_value": 507560.99,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-12",
+   "nav": 594273.0,
+   "cash": 88000.0,
+   "gross_position_value": 506273.0,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-13",
+   "nav": 592071.43,
+   "cash": 88000.0,
+   "gross_position_value": 504071.43,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-14",
+   "nav": 590950.58,
+   "cash": 88000.0,
+   "gross_position_value": 502950.58,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-15",
+   "nav": 592089.75,
+   "cash": 88000.0,
+   "gross_position_value": 504089.75,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-16",
+   "nav": 594958.32,
+   "cash": 88000.0,
+   "gross_position_value": 506958.32,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-17",
+   "nav": 597714.93,
+   "cash": 88000.0,
+   "gross_position_value": 509714.93,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-18",
+   "nav": 598599.86,
+   "cash": 88000.0,
+   "gross_position_value": 510599.86,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-19",
+   "nav": 597268.0,
+   "cash": 88000.0,
+   "gross_position_value": 509268.0,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-20",
+   "nav": 595052.79,
+   "cash": 88000.0,
+   "gross_position_value": 507052.79,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-21",
+   "nav": 593958.97,
+   "cash": 88000.0,
+   "gross_position_value": 505958.97,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-22",
+   "nav": 595145.35,
+   "cash": 88000.0,
+   "gross_position_value": 507145.35,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-23",
+   "nav": 598045.58,
+   "cash": 88000.0,
+   "gross_position_value": 510045.58,
+   "source": "demo-seed"
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "nav": 600000.0,
+   "cash": 41600.0,
+   "gross_position_value": 558400.0,
+   "source": "demo-seed"
+  }
+ ],
+ "positions_snapshot": [
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "ALPN",
+   "asset_class": "STK",
+   "market_value": 30000.0,
+   "quantity": 400
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "BAKR",
+   "asset_class": "STK",
+   "market_value": 40000.0,
+   "quantity": 800
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "BOLT",
+   "asset_class": "STK",
+   "market_value": 98400.0,
+   "quantity": 820
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "CRAG",
+   "asset_class": "STK",
+   "market_value": 22000.0,
+   "quantity": 550
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "DELT",
+   "asset_class": "STK",
+   "market_value": 60000.0,
+   "quantity": 500
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "EMBR",
+   "asset_class": "STK",
+   "market_value": 14000.0,
+   "quantity": 350
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "FERN",
+   "asset_class": "STK",
+   "market_value": 36000.0,
+   "quantity": 300
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "GALE",
+   "asset_class": "STK",
+   "market_value": 30000.0,
+   "quantity": 250
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "HALO",
+   "asset_class": "STK",
+   "market_value": 22000.0,
+   "quantity": 200
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "JIB",
+   "asset_class": "STK",
+   "market_value": 35000.0,
+   "quantity": 1000
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "KITE",
+   "asset_class": "STK",
+   "market_value": 20000.0,
+   "quantity": 160
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "LYNX",
+   "asset_class": "STK",
+   "market_value": 28000.0,
+   "quantity": 700
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "MAXG",
+   "asset_class": "STK",
+   "market_value": 40000.0,
+   "quantity": 100
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "NORD",
+   "asset_class": "STK",
+   "market_value": 45000.0,
+   "quantity": 900
+  },
+  {
+   "snapshot_date": "2026-12-24",
+   "symbol": "WIDE",
+   "asset_class": "STK",
+   "market_value": 38000.0,
+   "quantity": 380
+  }
+ ],
+ "rule_breaches": [
+  {
+   "id": 1,
+   "resolved_on": null,
+   "rule": "1",
+   "subject": "BOLT",
+   "severity": "WARN",
+   "observed": 0.164,
+   "threshold": 0.15,
+   "status": "OPEN",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "last_notified_on": "2026-12-24",
+   "notified_severity": "WARN"
+  },
+  {
+   "id": 2,
+   "resolved_on": null,
+   "rule": "2",
+   "subject": "Healthcare",
+   "severity": "ACTION",
+   "observed": 0.16,
+   "threshold": 0.15,
+   "status": "OPEN",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "last_notified_on": "2026-12-24",
+   "notified_severity": "ACTION"
+  }
+ ],
+ "theme_map": [
+  {
+   "symbol": "ALPN",
+   "theme": "Ex-US Developed",
+   "weight": 1.0
+  },
+  {
+   "symbol": "BAKR",
+   "theme": "Consumer Staples",
+   "weight": 1.0
+  },
+  {
+   "symbol": "BOLT",
+   "theme": "Technology",
+   "weight": 1.0
+  },
+  {
+   "symbol": "CRAG",
+   "theme": "Industrials",
+   "weight": 1.0
+  },
+  {
+   "symbol": "DELT",
+   "theme": "Healthcare",
+   "weight": 1.0
+  },
+  {
+   "symbol": "EMBR",
+   "theme": "Financials",
+   "weight": 1.0
+  },
+  {
+   "symbol": "FERN",
+   "theme": "Healthcare",
+   "weight": 1.0
+  },
+  {
+   "symbol": "GALE",
+   "theme": "Industrials",
+   "weight": 1.0
+  },
+  {
+   "symbol": "HALO",
+   "theme": "Technology",
+   "weight": 1.0
+  },
+  {
+   "symbol": "JIB",
+   "theme": "Emerging Markets",
+   "weight": 1.0
+  },
+  {
+   "symbol": "KITE",
+   "theme": "Technology",
+   "weight": 1.0
+  },
+  {
+   "symbol": "LYNX",
+   "theme": "Financials",
+   "weight": 1.0
+  },
+  {
+   "symbol": "MAXG",
+   "theme": "Technology",
+   "weight": 0.5
+  },
+  {
+   "symbol": "MAXG",
+   "theme": "Broad Index",
+   "weight": 0.5
+  },
+  {
+   "symbol": "NORD",
+   "theme": "Ex-US Developed",
+   "weight": 1.0
+  },
+  {
+   "symbol": "WIDE",
+   "theme": "Broad Index",
+   "weight": 1.0
+  }
+ ],
+ "exit_conditions": [
+  {
+   "symbol": "ALPN",
+   "thesis": "Alpine rail (fictional company)",
+   "invalidation": "Close below $60 weekly",
+   "review_by": "2027-06-22"
+  },
+  {
+   "symbol": "BAKR",
+   "thesis": "Bakery chain (fictional company)",
+   "invalidation": "Margin below 8%",
+   "review_by": "2027-06-22"
+  },
+  {
+   "symbol": "BOLT",
+   "thesis": "Fastener robots (fictional company)",
+   "invalidation": "Growth below 15%",
+   "review_by": "2027-06-22"
+  },
+  {
+   "symbol": "CRAG",
+   "thesis": "Quarry tools (fictional company)",
+   "invalidation": "Backlog falls two quarters",
+   "review_by": "2027-06-22"
+  },
+  {
+   "symbol": "DELT",
+   "thesis": "Clinic software (fictional company)",
+   "invalidation": "Churn above 5%",
+   "review_by": "2027-06-22"
+  },
+  {
+   "symbol": "EMBR",
+   "thesis": "Card network (fictional company)",
+   "invalidation": "Volume falls YoY",
+   "review_by": "2027-06-22"
+  },
+  {
+   "symbol": "FERN",
+   "thesis": "Plant medicine (fictional company)",
+   "invalidation": "Trial misses endpoint",
+   "review_by": "2027-06-22"
+  },
+  {
+   "symbol": "GALE",
+   "thesis": "Wind turbines (fictional company)",
+   "invalidation": "Close below $95 weekly",
+   "review_by": "2027-06-22"
+  },
+  {
+   "symbol": "HALO",
+   "thesis": "Lighting chips (fictional company)",
+   "invalidation": "Margin below 40%",
+   "review_by": "2027-06-22"
+  },
+  {
+   "symbol": "JIB",
+   "thesis": "Port operator (fictional company)",
+   "invalidation": "Volume falls two quarters",
+   "review_by": "2027-06-22"
+  },
+  {
+   "symbol": "KITE",
+   "thesis": "Drone mapping (fictional company)",
+   "invalidation": "Growth below 20%",
+   "review_by": "2027-06-22"
+  },
+  {
+   "symbol": "LYNX",
+   "thesis": "Small-shop lending (fictional company)",
+   "invalidation": "Defaults above 4%",
+   "review_by": "2027-06-22"
+  },
+  {
+   "symbol": "MAXG",
+   "thesis": "Growth index (fictional company)",
+   "invalidation": "Fee above 0.30%",
+   "review_by": "2027-06-22"
+  },
+  {
+   "symbol": "NORD",
+   "thesis": "Nordic utilities (fictional company)",
+   "invalidation": "Dividend cut",
+   "review_by": "2027-06-22"
+  },
+  {
+   "symbol": "WIDE",
+   "thesis": "Whole-market index (fictional company)",
+   "invalidation": "Fee above 0.10%",
+   "review_by": "2027-06-22"
+  }
+ ],
+ "rules_config": [
+  {
+   "key": "theme_cap.Technology",
+   "num_value": 0.35
+  },
+  {
+   "key": "theme_cap.Broad Index",
+   "num_value": 0.4
+  },
+  {
+   "key": "theme_cap.Ex-US Developed",
+   "num_value": 0.25
+  },
+  {
+   "key": "theme_cap.Industrials",
+   "num_value": 0.15
+  },
+  {
+   "key": "theme_cap.Emerging Markets",
+   "num_value": 0.15
+  },
+  {
+   "key": "theme_cap.Financials",
+   "num_value": 0.15
+  },
+  {
+   "key": "theme_cap.Consumer Staples",
+   "num_value": 0.15
+  },
+  {
+   "key": "theme_cap.Healthcare",
+   "num_value": 0.15
+  }
+ ]
+}

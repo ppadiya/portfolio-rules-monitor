@@ -1,0 +1,335 @@
+{
+  "_readme": "Golden fixtures for the rule evaluator. Every ticker, balance and weight is invented. Expected outputs are hand-verified against portfolio-rules-v1.md, and the evaluator MUST reproduce these exactly. Percentages are computed as value/nav and rounded to 4 decimal places for comparison.",
+  "theme_map": [
+    {
+      "symbol": "BOLT",
+      "theme": "Technology",
+      "weight": 1.0
+    },
+    {
+      "symbol": "BRIX",
+      "theme": "Technology",
+      "weight": 1.0
+    },
+    {
+      "symbol": "KITE",
+      "theme": "Technology",
+      "weight": 1.0
+    },
+    {
+      "symbol": "HALO",
+      "theme": "Technology",
+      "weight": 1.0
+    },
+    {
+      "symbol": "CYAN",
+      "theme": "Technology",
+      "weight": 1.0
+    },
+    {
+      "symbol": "MAXG",
+      "theme": "Technology",
+      "weight": 0.5
+    },
+    {
+      "symbol": "MAXG",
+      "theme": "Broad Index",
+      "weight": 0.5
+    },
+    {
+      "symbol": "GALE",
+      "theme": "Industrials",
+      "weight": 1.0
+    },
+    {
+      "symbol": "BAKR",
+      "theme": "Consumer Staples",
+      "weight": 1.0
+    },
+    {
+      "symbol": "JIB",
+      "theme": "Emerging Markets",
+      "weight": 1.0
+    },
+    {
+      "symbol": "LYNX",
+      "theme": "Financials",
+      "weight": 1.0
+    },
+    {
+      "symbol": "EMBR",
+      "theme": "Financials",
+      "weight": 1.0
+    },
+    {
+      "symbol": "DELT",
+      "theme": "Healthcare",
+      "weight": 1.0
+    }
+  ],
+  "theme_caps": {
+    "Technology": 0.35,
+    "Broad Index": 0.4,
+    "Ex-US Developed": 0.25,
+    "Industrials": 0.15,
+    "Emerging Markets": 0.15,
+    "Financials": 0.15,
+    "Consumer Staples": 0.15,
+    "Healthcare": 0.15
+  },
+  "rules_config": {
+    "r1_entry_cap": 0.1,
+    "r1_warn": 0.15,
+    "r1_action": 0.2,
+    "r2_warn": 0.3,
+    "r2_action": 0.35,
+    "r3_grace_until": "2026-08-31",
+    "r4d_long_premium_cap": 0.02,
+    "r4d_duplicate_underlying_threshold": 0.05,
+    "r5b_cash_floor": 0.05
+  },
+  "fixtures": [
+    {
+      "name": "stressed_book",
+      "_note": "Invented state. Exercises Rule 5a (margin debit), Rule 4d duplicate-underlying block, and ACTION-level breaches on both Rule 1 and Rule 2.",
+      "snapshot_date": "2026-07-26",
+      "account": {
+        "nav": 250000.0,
+        "cash": -12500.0
+      },
+      "positions": [
+        {
+          "symbol": "BAKR",
+          "asset_class": "STK",
+          "market_value": 22500.0
+        },
+        {
+          "symbol": "BOLT",
+          "asset_class": "STK",
+          "market_value": 52500.0
+        },
+        {
+          "symbol": "BRIX",
+          "asset_class": "STK",
+          "market_value": 42500.0
+        },
+        {
+          "symbol": "CYAN",
+          "asset_class": "STK",
+          "market_value": 5000.0
+        },
+        {
+          "symbol": "DELT",
+          "asset_class": "STK",
+          "market_value": 30000.0
+        },
+        {
+          "symbol": "EMBR",
+          "asset_class": "STK",
+          "market_value": 8000.0
+        },
+        {
+          "symbol": "GALE",
+          "asset_class": "STK",
+          "market_value": 12000.0
+        },
+        {
+          "symbol": "HALO",
+          "asset_class": "STK",
+          "market_value": 15000.0
+        },
+        {
+          "symbol": "JIB",
+          "asset_class": "STK",
+          "market_value": 20000.0
+        },
+        {
+          "symbol": "KITE",
+          "asset_class": "STK",
+          "market_value": 17500.0
+        },
+        {
+          "symbol": "LYNX",
+          "asset_class": "STK",
+          "market_value": 9000.0
+        },
+        {
+          "symbol": "MAXG",
+          "asset_class": "STK",
+          "market_value": 24000.0
+        },
+        {
+          "symbol": "KITE",
+          "asset_class": "OPT",
+          "market_value": 4500.0,
+          "option": {
+            "right": "CALL",
+            "direction": "LONG",
+            "strike": 90.0,
+            "expiry": "2027-01-15",
+            "contracts": 2
+          }
+        }
+      ],
+      "expected_breaches": [
+        {
+          "rule": "5a",
+          "subject": "CASH",
+          "observed": -12500.0,
+          "threshold": 0.0,
+          "severity": "ACTION"
+        },
+        {
+          "rule": "1",
+          "subject": "BOLT",
+          "observed": 0.21,
+          "threshold": 0.2,
+          "severity": "ACTION"
+        },
+        {
+          "rule": "1",
+          "subject": "BRIX",
+          "observed": 0.17,
+          "threshold": 0.15,
+          "severity": "WARN"
+        },
+        {
+          "rule": "2",
+          "subject": "Technology",
+          "observed": 0.578,
+          "threshold": 0.35,
+          "severity": "ACTION"
+        },
+        {
+          "rule": "4d",
+          "subject": "KITE",
+          "observed": 0.07,
+          "threshold": 0.05,
+          "severity": "ACTION"
+        },
+        {
+          "rule": "3",
+          "subject": "ALL",
+          "observed": 12,
+          "threshold": 0,
+          "severity": "WARN"
+        }
+      ],
+      "expected_clear": [
+        "4a",
+        "4b",
+        "4c",
+        "5b",
+        "6"
+      ]
+    },
+    {
+      "name": "boundary_book",
+      "_note": "Invented state after closing DELT, CYAN, EMBR and the KITE call and clearing the margin debit. BOLT at 19.998% is a deliberate boundary case: it must produce WARN, not ACTION. If the evaluator returns ACTION here, the comparison operator is >= where it should be >.",
+      "snapshot_date": "2026-07-30",
+      "account": {
+        "nav": 262520.0,
+        "cash": 47520.0
+      },
+      "positions": [
+        {
+          "symbol": "BAKR",
+          "asset_class": "STK",
+          "market_value": 22500.0
+        },
+        {
+          "symbol": "BOLT",
+          "asset_class": "STK",
+          "market_value": 52500.0
+        },
+        {
+          "symbol": "BRIX",
+          "asset_class": "STK",
+          "market_value": 42500.0
+        },
+        {
+          "symbol": "GALE",
+          "asset_class": "STK",
+          "market_value": 12000.0
+        },
+        {
+          "symbol": "HALO",
+          "asset_class": "STK",
+          "market_value": 15000.0
+        },
+        {
+          "symbol": "JIB",
+          "asset_class": "STK",
+          "market_value": 20000.0
+        },
+        {
+          "symbol": "KITE",
+          "asset_class": "STK",
+          "market_value": 17500.0
+        },
+        {
+          "symbol": "LYNX",
+          "asset_class": "STK",
+          "market_value": 9000.0
+        },
+        {
+          "symbol": "MAXG",
+          "asset_class": "STK",
+          "market_value": 24000.0
+        }
+      ],
+      "expected_breaches": [
+        {
+          "rule": "1",
+          "subject": "BOLT",
+          "observed": 0.2,
+          "threshold": 0.15,
+          "severity": "WARN"
+        },
+        {
+          "rule": "1",
+          "subject": "BRIX",
+          "observed": 0.1619,
+          "threshold": 0.15,
+          "severity": "WARN"
+        },
+        {
+          "rule": "2",
+          "subject": "Technology",
+          "observed": 0.5314,
+          "threshold": 0.35,
+          "severity": "ACTION"
+        },
+        {
+          "rule": "3",
+          "subject": "ALL",
+          "observed": 9,
+          "threshold": 0,
+          "severity": "WARN"
+        }
+      ],
+      "expected_clear": [
+        "4a",
+        "4b",
+        "4c",
+        "4d",
+        "5a",
+        "5b",
+        "6"
+      ]
+    }
+  ],
+  "dedup_test": {
+    "_note": "Run boundary_book twice in sequence. The first run must emit a Telegram digest. The second must emit nothing, because no breach is new or escalated. Then raise BOLT market_value to 53000.00 (20.19% of NAV) and run again — this must emit, because BOLT escalates WARN -> ACTION. This is the single most important behavioural test in the suite.",
+    "sequence": [
+      "boundary_book",
+      "boundary_book",
+      "bolt_escalated"
+    ],
+    "expected_notifications": [
+      1,
+      0,
+      1
+    ]
+  }
+}

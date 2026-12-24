@@ -1,0 +1,17 @@
+# Pinned runtime dependencies for the VM.
+#
+#   .venv/bin/pip install -r requirements.txt
+#
+# Exact versions, including transitives, so that a deploy six months from now
+# installs what was tested rather than whatever the resolver picks that day.
+# Regenerate with `pip freeze` after any deliberate upgrade, and run
+# `pip-audit` before committing the result.
+#
+# Dev tooling (pytest, ruff) is not here — it never runs on the VM. Install it
+# with `pip install -e ".[dev]"`.
+
+certifi==2026.7.22
+charset-normalizer==3.4.9
+idna==3.18
+requests==2.34.2
+urllib3==2.7.0

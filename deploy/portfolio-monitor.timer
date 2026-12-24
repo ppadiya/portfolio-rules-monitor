@@ -1,0 +1,45 @@
+# Fires the monitor twice a day, after the US close.
+#
+# 06:00 Asia/Singapore. The VM's system clock is UTC, so the timezone suffix is
+# doing real work here — it resolves to 22:00 UTC the previous day. Verified on
+# this host with:
+#
+#   systemd-analyze calendar '*-*-* 06:00:00 Asia/Singapore'
+#
+# (Timezone suffixes are usually quoted as needing systemd 252+; Ubuntu 22.04's
+# 249.11 backport handles them, which was checked before writing this.)
+#
+# 16:00 Asia/Singapore was added 2026-08-04: the 06:00 run is only ~2h after
+# NYSE close, too early for IBKR to have finalized that day's Activity Flex
+# "Last Business Day" statement, so it was consistently reading D-1 (confirmed
+# from portfolio-monitor logs Jul29-Aug3). 16:00 SGT is IBKR's early morning
+# ET, past their overnight finalization batch, giving the query a second
+# chance to pick up the freshly-finalized prior-day statement same calendar
+# day instead of waiting for tomorrow's 06:00 run. Exact IBKR finalization
+# time isn't documented publicly — this slot is a first guess to monitor and
+# tune, not a verified cutoff.
+#
+# Daily, not weekdays only. A weekend run re-reads Friday's statement, finds
+# every breach persisting and sends nothing — the dedup state machine already
+# handles it, so no calendar logic is needed here or anywhere else. Two runs
+# a day is likewise safe for the same reason: save_snapshot upserts on
+# snapshot_date and the notifier's dedup gate is same-day idempotent.
+
+[Unit]
+Description=Run the IBKR portfolio rules monitor twice daily at 06:00 and 16:00 SGT
+Documentation=file:/opt/portfolio-monitor/README.md
+
+[Timer]
+OnCalendar=*-*-* 06:00:00 Asia/Singapore
+OnCalendar=*-*-* 16:00:00 Asia/Singapore
+
+# If the VM was down at 06:00, run once on the next boot rather than skipping
+# the day silently. Re-running with an unchanged snapshot is safe: the state
+# machine sends nothing when nothing is new.
+Persistent=true
+
+AccuracySec=1min
+Unit=portfolio-monitor.service
+
+[Install]
+WantedBy=timers.target
